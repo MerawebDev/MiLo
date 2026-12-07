@@ -1,0 +1,77 @@
+name: Bug report
+description: Report a reproducible problem with MiLo beta.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve MiLo. Search existing issues first.
+        This report will be public. Remove passwords, Plex tokens, private server URLs, email addresses and personal viewing details. Do not attach media files or complete unreviewed logs.
+        For security concerns, email admin@merawebdev.com instead.
+  - type: input
+    id: version
+    attributes:
+      label: MiLo version
+      placeholder: "For example: 0.7.14 beta"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: "For example: Zidoo Z3000 Pro or NVIDIA Shield TV Pro"
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Device firmware and Android version
+      description: Include both if available.
+    validations:
+      required: true
+  - type: dropdown
+    id: player
+    attributes:
+      label: Selected player
+      options:
+        - Automatic
+        - Zidoo native player
+        - MiLo built-in player
+        - Not a playback issue
+        - Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Start with the screen or action needed to reproduce the problem.
+      placeholder: |
+        1. Open...
+        2. Choose...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Include the exact error text if one appears.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant playback or library details
+      description: If relevant, include local/shared server, original/converted playback, container, codecs and subtitle type. Do not include private addresses, tokens or full file paths.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted screenshots or short log excerpt
+      description: Optional. Check every attachment for private information before uploading it.

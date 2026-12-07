@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest an improvement for MiLo.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggestions from real TV setups are welcome. Search existing issues first and keep one idea per request.
+        This issue is public. Do not include passwords, Plex tokens or private server details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would this improve?
+      description: Describe the situation or problem you encounter.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Suggested behaviour
+      description: Explain what you would like MiLo to do.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or examples
+      description: Optional. Describe a workaround or an example that explains the idea.
+  - type: input
+    id: setup
+    attributes:
+      label: Device and player
+      description: Optional. Useful when the idea depends on a particular device or player.
