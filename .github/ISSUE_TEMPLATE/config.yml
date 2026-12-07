@@ -4,5 +4,5 @@ contact_links:
     url: https://forum.zidoo.tv/index.php?threads/beta-milo-free-plex-client-with-native-zidoo-playback-intro-skip-and-next-episode.104401/
     about: General questions and discussion with other MiLo beta users.
   - name: Private support or security report
-    url: mailto:admin@merawebdev.com
-    about: Use email for sensitive reports. Do not post passwords or Plex tokens.
+    url: https://merawebdev.com/support.html
+    about: Find the private support email. Do not post passwords or Plex tokens.
