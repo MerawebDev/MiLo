@@ -6,7 +6,7 @@ This repository is the public place to **report bugs, suggest features and follo
 
 ## Get MiLo
 
-- [Download the latest beta APK](https://github.com/MerawebDev/MiLo/releases/latest)
+- [Download the latest beta APK](https://github.com/MerawebDev/MiLo/releases)
 - [All published releases](https://github.com/MerawebDev/MiLo/releases)
 - [MiLo website](https://merawebdev.com/)
 - [Zidoo community thread](https://forum.zidoo.tv/index.php?threads/beta-milo-free-plex-client-with-native-zidoo-playback-intro-skip-and-next-episode.104401/)
@@ -16,7 +16,7 @@ MiLo is currently a beta. Android 8.0 or newer, a Plex account and access to a P
 
 ## Install or update
 
-1. Open the [latest release](https://github.com/MerawebDev/MiLo/releases/latest) and download the APK under **Assets**. For 0.7.14, use **MiLo-0.7.14-Android-TV.apk** on both Zidoo and NVIDIA Shield.
+1. Open the [beta releases](https://github.com/MerawebDev/MiLo/releases), choose the newest version and download the APK under **Assets**. For 0.7.14, use **MiLo-0.7.14-Android-TV.apk** on both Zidoo and NVIDIA Shield.
 2. Transfer the APK to your device and open it with a file manager. Allow that file manager to install apps if Android asks.
 3. If MiLo is already installed, choose **Update**. Do not uninstall it first: uninstalling removes the app's local settings and data. Android can update an existing copy only when its package and signing certificate match.
 4. Open MiLo, link your Plex account if this is your first installation, and select the libraries you want to use.
